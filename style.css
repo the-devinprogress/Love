@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #ffe4ec,
+        #ffc4d6,
+        #fff0f5
+    );
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 450px;
+
+    padding: 45px 25px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 35px rgba(220, 100, 140, 0.2);
+}
+
+.heart {
+    font-size: 65px;
+    color: #ff6b9d;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #d94f7b;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #e76b91;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #865565;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 14px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #ff78a5;
+    color: white;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ed5288;
+    transform: scale(1.07);
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+}
+
+/* BUTTON GROUP */
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.yes-btn {
+    background: #C98F9D;
+}
+
+.no-btn {
+    background: #B8A99A;
+}
+
+.yes-btn:hover {
+    background: #B97889;
+}
+
+.no-btn:hover {
+    background: #9D8B7B;
+}
+
+/* PAGE ANIMATION */
+
+#page1,
+#page2,
+#page3 {
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .button-group {
+        gap: 12px;
+    }
+
+    .button-group button {
+        padding: 12px 25px;
+    }
+
+}
+
+/* DATE SELECTION BOXES */
+
+.date-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.date-box {
+    background: #F7F3EB;
+    border: 2px solid #E5C8C8;
+    border-radius: 18px;
+
+    padding: 20px 15px;
+    width: 145px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.date-box span {
+    font-size: 35px;
+}
+
+.date-box h3 {
+    color: #A66F7D;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.date-box p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.date-box:hover {
+    transform: translateY(-7px);
+    background: #F1E4DF;
+    border-color: #C98F9D;
+}
+
+/* BOTH OPTION LINK */
+
+.both-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.both-text a {
+    color: #B97889;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.both-text a:hover {
+    color: #96566A;
+}
+
+#date-message {
+    color: #A66F7D;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .date-options {
+        gap: 12px;
+    }
+
+    .date-box {
+        width: 45%;
+        min-width: 125px;
+        padding: 15px 10px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+
+}
